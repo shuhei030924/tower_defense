@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce56a6b30849214488d0452b9775989d, type: 3}
+  m_Name: BasicTowerData
+  m_EditorClassIdentifier: Assembly-CSharp::TowerData
+  towerName: BasicTower
+  cost: 100
+  prefab: {fileID: 3724394781316613753, guid: c963dd4950a02ed4eb65ede310b8132b, type: 3}
+  icon: {fileID: 0}
+  range: 5
+  fireRate: 1
+  damage: 2
+  isSlowTower: 0
+  slowAmount: 0.5
+  isAreaDamage: 0
+  areaRadius: 2

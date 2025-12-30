@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce56a6b30849214488d0452b9775989d, type: 3}
+  m_Name: CannonTowerData
+  m_EditorClassIdentifier: Assembly-CSharp::TowerData
+  towerName: CannonTower
+  cost: 150
+  prefab: {fileID: 3406816788637332749, guid: 5f47c88283529e4478437ac19ae47056, type: 3}
+  icon: {fileID: 0}
+  range: 4
+  fireRate: 0.5
+  damage: 5
+  isSlowTower: 0
+  slowAmount: 0.5
+  isAreaDamage: 1
+  areaRadius: 2
